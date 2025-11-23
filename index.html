@@ -1,0 +1,188 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>i'm sorry</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;700;900&display=swap" rel="stylesheet">
+    
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+</head>
+<body>
+    <!-- Splash Screen -->
+    <div class="splash-screen">
+        <div class="splash-content">
+            <h1 class="splash-title">
+                <span class="splash-line splash-typing" data-text="you open this,"></span>
+                <span class="splash-line splash-typing" data-text="i open up."></span>
+            </h1>
+            <p class="splash-hint">click when you're ready to listen</p>
+            <p class="splash-device-hint">use pc for best experience</p>
+            <button class="splash-button">
+                <span>i'm ready</span>
+            </button>
+        </div>
+        <div class="floating-hearts">
+            <span class="heart">♡</span>
+            <span class="heart">♡</span>
+            <span class="heart">♡</span>
+            <span class="heart">♡</span>
+            <span class="heart">♡</span>
+        </div>
+    </div>
+
+    <canvas id="fluid"></canvas>
+    
+    <div class="progress-bar"></div>
+    <div class="scroll-progress-text">0%</div>
+
+    <main>
+        <section class="hero">
+            <div class="hero-text">
+                <h1><span class="line">i fucked up.</span><span class="line">i know.</span></h1>
+                <p class="subtitle">but i need you to know why losing you terrifies me</p>
+                
+                <div class="scroll-indicator">
+                    <span>↓</span>
+                </div>
+            </div>
+        </section>
+
+        <section class="chapter" data-chapter="1">
+            <div class="split-layout">
+                <div class="sticky-side">
+                    <div class="number">there are thousands of reasons</div>
+                    <h2 class="typewriter-title" data-text="but these|destroy me|the most">but these<br/>destroy me<br/>the most</h2>
+                </div>
+                <div class="scroll-content">
+                    <div class="reveal-card">
+                        <h3>that stupid words you mispronounce</h3>
+                        <p>when you say words like "khineya". when you snort because you're laughing too hard. that's the only sound i want to hear for the rest of my life. i replay it in my head when i can't sleep.</p>
+                    </div>
+                    <div class="reveal-card">
+                        <h3>the way you see me</h3>
+                        <p>you see the version of me i'm trying to become. not the mess i am right now. you believe in that guy even when i don't. that's rare. that's everything.</p>
+                    </div>
+                    <div class="reveal-card">
+                        <h3>the quiet moments</h3>
+                        <p>when we're just existing in the same space. no words. no expectations. just breathing the same air. that's when i feel most at home. most myself. most safe.</p>
+                    </div>
+                    <div class="reveal-card">
+                        <h3>your heart</h3>
+                        <p>how you remember what i said three weeks ago. how you pause to pspspsps every cat. how you say ya toutou when something cute happens. how you love with your whole chest even when it hurts you. you're pure.</p>
+                    </div>
+                    <div class="reveal-card">
+                        <h3>every version of my future has you in it</h3>
+                        <p>i've tried to picture it without you. i can't. every dream, every plan, every random tuesday morning—you're there. losing you means losing the only future that makes sense.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="chapter" data-chapter="2">
+            <div class="split-layout">
+                <div class="sticky-side">
+                    <div class="number">i'm not making excuses</div>
+                    <h2 class="typewriter-title" data-text="this is just|the truth|of what i did">this is just<br/>the truth<br/>of what i did</h2>
+                </div>
+                <div class="scroll-content">
+                    <div class="reveal-card dark">
+                        <h3>i didnt listen </h3>
+                        <p>you told multiple times to stop doing things like touching in public and controlling myself but i didnt, i'm sorry.</p>
+                    </div>
+                    <div class="reveal-card dark">
+                        <h3>i thought of myself first sometimes</h3>
+                        <p>i was caring about my side of the story more than yours in some topics we talked about</p>
+                    </div>
+                    <div class="reveal-card dark">
+                        <h3>my ego became more important than you</h3>
+                        <p>being right mattered more than being close. winning the argument mattered more than winning the morning after. i was so focused on my pride that i forgot the only thing worth protecting was you. us. that kills me.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="chapter" data-chapter="3">
+            <div class="split-layout">
+                <div class="sticky-side">
+                    <div class="number">i'm not just sorry</div>
+                    <h2 class="typewriter-title" data-text="i'm going to|be different.|watch.">i'm going to<br/>be different.<br/>watch.</h2>
+                </div>
+                <div class="scroll-content">
+                    <div class="reveal-card promise">
+                        <div class="icon">→</div>
+                        <div>
+                            <h3>i'll actually listen this time</h3>
+                            <p> i'll listen like your words are the only thing that matters. because they are.</p>
+                        </div>
+                    </div>
+                    <div class="reveal-card promise">
+                        <div class="icon">→</div>
+                        <div>
+                            <h3>we`ll talk more</h3>
+                            <p>not about simple things, but about things that we have different opinions on and how we can understand each other better.</p>
+                        </div>
+                    </div>
+                    <div class="reveal-card promise">
+                        <div class="icon">→</div>
+                        <div>
+                            <h3>i'll choose us over being right</h3>
+                            <p>every time. i'll say "i was wrong" when i am. i'll say "i hear you" when you're hurt. i'll ask "what do you need from me" instead of assuming. ego lost us once. never again.</p>
+                        </div>
+                    </div>
+                    <div class="reveal-card promise">
+                        <div class="icon">→</div>
+                        <div>
+                            <h3>i'll prove it, not just promise it</h3>
+                            <p>talk is cheap. i know. so watch me. watch me do the things I never did before because youre worth it</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="finale">
+            <div class="finale-content">
+                <div class="finale-message">
+                    <p class="typing-message" data-text="look, i built this not to impress you but because sometimes i can't find the right words when i'm talking to you."></p>
+                    <p class="typing-message" data-text="but here's what i know:"></p>
+                    <p class="typing-message highlight" data-text="losing you is not an option i'm willing to accept."></p>
+                    <p class="typing-message" data-text="i'll do whatever it takes. space. time. uncomfortable conversations at 2am. all of it."></p>
+                    <p class="typing-message" data-text="just don't give up on us yet."></p>
+                </div>
+               
+                <button class="final-cta">
+                    <span>please. can we meet tomorrow and settle it?</span>
+                    <div class="ripple"></div>
+                </button>
+                <footer class="site-footer">
+                    <p>made with regret, hope, and 1 shot of espresso</p>
+                </footer>
+            </div>
+        </section>
+    </main>
+
+    <!-- Easter Egg Modal -->
+    <button class="secret-trigger">joyeux nous?</button>
+    
+    <div class="modal-overlay">
+        <div class="modal-content">
+            <button class="modal-close">&times;</button>
+            <div class="modal-inner">
+                <div class="modal-date">july 22, 2025</div>
+                <h2>the day everything started</h2>
+                <p class="modal-text">we started talking. i added you on instagram. a mathematically nearly impossible probability of instagram putting you in my suggestions.</p>
+                <p class="modal-text highlight">but i'm glad it went that way.</p>
+                <p class="modal-text">124 days ago. every single one mattered.</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,27 @@
+﻿// Particle intensity on CTA hover
+cta.addEventListener('mouseenter', () => {
+    gsap.to(particlesMaterial, { size: 0.04, opacity: 1, duration: 0.5 });
+});
+
+cta.addEventListener('mouseleave', () => {
+    gsap.to(particlesMaterial, { size: 0.03, opacity: 0.8, duration: 0.5 });
+});
+
+// Modal Easter Egg
+const secretTrigger = document.querySelector('.secret-trigger');
+const modalOverlay = document.querySelector('.modal-overlay');
+const modalClose = document.querySelector('.modal-close');
+
+secretTrigger.addEventListener('click', () => {
+    modalOverlay.classList.add('active');
+});
+
+modalClose.addEventListener('click', () => {
+    modalOverlay.classList.remove('active');
+});
+
+modalOverlay.addEventListener('click', (e) => {
+    if (e.target === modalOverlay) {
+        modalOverlay.classList.remove('active');
+    }
+});
